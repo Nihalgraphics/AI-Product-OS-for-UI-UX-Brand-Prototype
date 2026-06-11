@@ -1,4 +1,4 @@
-# AI Product OS
+# AI Product OS — UI/UX · Brand · Prototype
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-6366f1.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-8_installed-818cf8.svg)](#installed-skills)

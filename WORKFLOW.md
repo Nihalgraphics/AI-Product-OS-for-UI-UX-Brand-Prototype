@@ -1,4 +1,4 @@
-# AI Product OS — Complete Workflow Guide
+# AI Product OS — UI/UX · Brand · Prototype — Complete Workflow Guide
 
 > Welcome. This is your step-by-step operating manual for designing and shipping premium mobile & web products using AI tools. Whether you're a designer learning to code, or a developer learning to design — this guide meets you where you are.
 >
